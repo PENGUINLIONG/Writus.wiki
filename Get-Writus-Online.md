@@ -1,4 +1,4 @@
-# Run Writus
+# Get Writus Online
 
 When you have done configuration, you can start your Writus.
 
