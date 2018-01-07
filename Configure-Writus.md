@@ -29,6 +29,12 @@ There are two fields needed in table `[tls]`:
 
 If you are using Let's Encrypt and their Certbot, run `certbot certificates` to see where the certificate and the private key are.
 
+**NOTE** Certbot will produce a key not directly usable to Writus (because it's not RSA key). But the private key can be converted to an valid RSA one with OpenSSL:
+
+```sh
+openssl rsa -inform PEM -outform PEM -in privkey.pem -out privkey.rsa.pem
+```
+
 It's well-known that OpenSSL is vulnerable to types of attack，so Writus uses a rusty alternative, [rustls](https://github.com/ctz/rustls), to support TLS. If it really does matter, you still want to use OpenSSL, you can run Writus without TLS configuration, and use Nginx to proxy your HTTPS requests to Writus.
 
 ## Extra Configuration
