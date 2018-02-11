@@ -24,7 +24,8 @@ There are two types of templates: *page template* and *fragment template*. Page 
 
 |Key|Description|
 |-|-|
-|`link`|Link to the article presented.|
+|`link`|Absolute link to the article presented.|
+|`id`|ID of the article presented.|
 |`title`|Title of the article.|
 |`content`|Content of the article.|
 
