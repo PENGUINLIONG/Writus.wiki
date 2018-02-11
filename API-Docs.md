@@ -36,7 +36,7 @@ Update the content of article (`content.md` in `path`) at the given path. If the
 
 Metadata API allows control over metadata of articles in the `published_dir`.
 
-Metadata fields are the foundation of post indexing. Any change to article's `index_key` and/or the corresponding `index_key_type` will trigger a change in post index. Notice that JSON doesn't define the type for `datetime`, the indexer will try to parse a string into `datetime` if the `index_key_type` is set to `datetime`.
+Metadata fields are the foundation of post indexing. Any change to article's `index_key` and/or the corresponding `index_key_type` will trigger a change in post index. Notice that JSON doesn't define the type for `datetime`, the indexer will try to parse a string into `datetime` if the `index_key_type` is set to `datetime`. However, if an article's metadata has a field `noIndex` set `true`, the article will be ignored.
 
 **`DELETE metadata{/path..}`**  
 Remove the metadata of article in `path`.
